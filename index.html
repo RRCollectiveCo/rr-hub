@@ -380,7 +380,7 @@ render(); setInterval(render, 10*60*1000);
       <article class="st">
         <div class="icon" aria-hidden="true">▢</div>
         <h2>Pack Station</h2>
-        <div class="who"><span>Amber</span><span>Stephanie</span><span>Hollie</span></div>
+        <div class="who"><span>Amber</span><span>Stephanie</span><span>Jenna</span><span>Hollie</span></div>
         <ul>
           <li>Scan-to-verify every order</li>
           <li>On time: the 24/48-hour shipping clock on every order <span class="new">New</span></li>
@@ -541,7 +541,7 @@ render(); setInterval(render, 10*60*1000);
         <tr><td><strong>Stephanie</strong></td><td class="c yes">Editor</td><td class="c yes">Editor</td><td class="c yes">Editor</td><td class="c muted">—</td><td class="c yes">Editor</td><td class="c muted">—</td><td class="c muted">—</td><td class="c muted">—</td><td class="c muted">—</td></tr>
         <tr><td><strong>Joella</strong></td><td class="c yes">Contributor</td><td class="c yes">Contributor</td><td class="c yes">Contributor</td><td class="c muted">—</td><td class="c muted">—</td><td class="c muted">—</td><td class="c muted">—</td><td class="c muted">—</td><td class="c muted">—</td></tr>
         <tr><td><strong>Amber</strong></td><td class="c yes">Contributor</td><td class="c yes">Contributor</td><td class="c yes">Contributor</td><td class="c muted">—</td><td class="c yes">Contributor</td><td class="c muted">—</td><td class="c muted">—</td><td class="c muted">—</td><td class="c muted">—</td></tr>
-        <tr><td><strong>Jenna</strong></td><td class="c yes">Contributor</td><td class="c muted">—</td><td class="c yes">Contributor</td><td class="c yes">Contributor</td><td class="c muted">—</td><td class="c muted">—</td><td class="c muted">—</td><td class="c muted">—</td><td class="c muted">—</td></tr>
+        <tr><td><strong>Jenna</strong></td><td class="c yes">Contributor</td><td class="c yes">Contributor</td><td class="c yes">Contributor</td><td class="c yes">Contributor</td><td class="c muted">—</td><td class="c muted">—</td><td class="c muted">—</td><td class="c muted">—</td><td class="c muted">—</td></tr>
         <tr><td><strong>Sharon</strong></td><td class="c yes">Contributor</td><td class="c muted">—</td><td class="c muted">—</td><td class="c muted">—</td><td class="c yes">Contributor</td><td class="c muted">—</td><td class="c muted">—</td><td class="c muted">—</td><td class="c muted">—</td></tr>
       </tbody>
     </table></div>
@@ -616,7 +616,7 @@ const PEOPLE = {
   Stephanie:{ role:'Manager', apps:['team','pack','inv','care','holiday','hcal'], guide:A('9sHATm9BX33e3wAQ3kNNt1'), tiles:['ship','care','prod','timeoff','supplies','off'] },
   Amber:{ role:'Shipping', apps:['pack','hcal','inv','team'], guide:A('QSYpoE4ncVX39emBog11Dt'), tiles:['ship','supplies','off'] },
   Joella:{ role:'Production', apps:['inv','pack','hcal','team'], guide:A('LUBG8N3zfHJD9SFPPbySrx'), tiles:['prod','off'] },
-  Jenna:{ role:'Content', apps:['content','hcal','team','inv'], guide:A('Y95SJGU1eMd9CDVobubfra'), tiles:['content','off'] },
+  Jenna:{ role:'Content', apps:['content','pack','hcal','team','inv'], guide:A('Y95SJGU1eMd9CDVobubfra'), tiles:['content','off'] },
   Sharon:{ role:'Customer care', apps:['care','hcal','team'], guide:'https://claude.ai/code/artifact/c7256bd1-e440-4f4a-b79d-0262d14d5de0', tiles:['care','off'] }
 };
 const H = { db:null, me: LS.get('rr-hub-me') || '', canEdit:false, isOwner:false, locked:false, today:null, notes:[] };
@@ -859,7 +859,7 @@ THE HUB (this page)
 - Today's holiday sale shows at the top during the holiday season (from the Holiday Calendar).
 - Make it an app: Safari → Share → Add to Home Screen; Chrome → ⋮ menu → Cast, save and share → Create shortcut (or Install page as app).
 
-PACK STATION (Amber, Stephanie, Hollie)
+PACK STATION (Amber, Stephanie, Jenna, Hollie)
 - Pick "Packing as" (your name) first. Tap an order in "Ready to pack", or scan the order barcode on its pick slip. Then scan every item. When everything is scanned it saves automatically and says "Seal the box and put on its shipping label."
 - Items with no barcode show a "Checked by hand" button. A bundle's own box label checks off every jar inside it.
 - "Put this order back" cancels without saving. "Finish without full scan…" needs a reason and is logged for review.
